@@ -1,1 +1,0 @@
-Welcome to the AETHERMIND-PROGRAMMING-LLM-v2.0 wiki!
